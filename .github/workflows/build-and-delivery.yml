@@ -25,4 +25,4 @@ jobs:
           context: .
           file: ./backend/Dockerfile
           push: true
-          tags: ${{ vars.DOCKERHUB_USERNAME }}/my-app:latest
+          tags: redlinepbs1/my-app:latest
